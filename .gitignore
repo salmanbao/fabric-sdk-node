@@ -26,7 +26,8 @@ fabric-ca-client/.DS_Store
 test/fixtures/src/github.com/example_cc/junk.go
 *.csv
 *.heapsnapshot
-.vscode
 .idea
 test/typescript/**/*.js
 test/typescript/**/*.js.map
+config.bat
+node_modules
