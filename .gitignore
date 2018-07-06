@@ -27,7 +27,6 @@ fabric-ca-client/.DS_Store
 test/fixtures/src/github.com/example_cc/junk.go
 *.csv
 *.heapsnapshot
-.vscode
 .idea
 .nyc_output/*
 test/typescript/**/*.js
@@ -35,3 +34,5 @@ test/typescript/**/*.js.map
 yarn.lock
 test/fixtures/src/node_cc/example_cc/.npmrc
 test/fixtures/src/node_cc/example_cc1/.npmrc
+config.bat
+node_modules

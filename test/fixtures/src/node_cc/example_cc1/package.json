@@ -5,11 +5,11 @@
   "main": "chaincode.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node chaincode.js"
+    "start": "node init && node chaincode.js"
   },
   "author": "",
   "license": "ISC",
   "dependencies": {
-	  "fabric-shim": "unstable"
+    "fabric-shim": "unstable"
   }
 }
